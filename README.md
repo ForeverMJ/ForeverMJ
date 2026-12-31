@@ -26,12 +26,12 @@ langs:    { zh: native, ja: JLPT N2, en: papers & docs }
 
 <pre>
 <b>$ tail -n 6 ~/.activity.log</b>   <i># refreshed daily by GitHub Actions</i>
-<!--START_SECTION:activity-->2026-12-25  <a href="https://github.com/ForeverMJ/assay-judge">assay-judge</a>           init: do not list PATH=&quot;$1:$PATH&quot; as a cause
+<!--START_SECTION:activity-->2026-12-30  <a href="https://github.com/ForeverMJ/ForeverMJ.github.io">ForeverMJ.github.io</a>   Edit the Japanese and English formal verification e…
+2026-12-30  <a href="https://github.com/ForeverMJ/ForeverMJ.github.io">ForeverMJ.github.io</a>   Publish Rethinking Formal Verification for AI Agent…
+2026-12-25  <a href="https://github.com/ForeverMJ/assay-judge">assay-judge</a>           init: do not list PATH=&quot;$1:$PATH&quot; as a cause
 2026-12-25  <a href="https://github.com/ForeverMJ/assay-judge">assay-judge</a>           Release 0.5.0
 2026-12-17  <a href="https://github.com/ForeverMJ/verified-data-kernels">verified-data-kernels</a> Record complete XXH3 short replay and isolate class…
-2026-12-16  <a href="https://github.com/ForeverMJ/verified-data-kernels">verified-data-kernels</a> Record Boulder xxHash state-input repair and compar…
-2026-12-13  <a href="https://github.com/ForeverMJ/fp16-port">fp16-port</a>             Run FP16 migration through Boulder dispatch, superv…
-2026-12-13  <a href="https://github.com/ForeverMJ/fp16-port">fp16-port</a>             Port the complete FP16 host API to Rust and verify …<!--END_SECTION:activity-->
+2026-12-16  <a href="https://github.com/ForeverMJ/verified-data-kernels">verified-data-kernels</a> Record Boulder xxHash state-input repair and compar…<!--END_SECTION:activity-->
 </pre>
 
 <details>
